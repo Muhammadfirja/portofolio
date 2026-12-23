@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Muhammad Firjatullah</title>
+<meta name="claude:search" content="Website portofolio pribadi Muhammad Firjatullah dari Medan: karya web dan penanganan perangkat keras. Pengunjung bisa memperbesar tangkapan layar web, memilih komponen pada gambar laptop terbuka, melihat sertifikat, membaca pengalaman kerja, dan menghubungi lewat WhatsApp atau email. Tampilan biru dan putih. Personal portfolio, CV online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#10203f;--soft:#4a5875;--line:#d5e0f3;--panel:#eff5ff;--navy:#1d56c9;--accent:#1d56c9;--shade:#c9dbfa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+h1,h2{font-weight:800;font-stretch:112%;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5.6vw,70px)}
+h2{font-size:clamp(32px,4.2vw,50px)}
+h3{font-size:22px;line-height:1.25;font-weight:750;font-stretch:106%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #6f8fe0;outline-offset:3px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.lead{max-width:62ch;color:var(--soft);margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:6px;border:2px solid transparent;font-weight:700;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--navy);color:#fff}.b2{border-color:var(--accent);color:var(--accent)}.end .b1{background:#fff;color:var(--navy)}
+
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:24px;padding:0 max(5vw,18px);max-width:calc(1240px + 10vw);min-height:60px}
+header b{font-weight:800;font-stretch:112%;white-space:nowrap;margin-right:auto}
+nav{display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:16px 12px;text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+
+.hero{background:var(--panel);overflow:clip;padding:0 max(5vw,18px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:24px;align-items:end}
+.hero .t{align-self:center;padding:48px 0}
+.hero p{color:var(--soft);font-size:clamp(17px,1.5vw,20px);max-width:46ch;margin:22px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.col{position:relative;height:clamp(420px,50vw,650px)}
+.col img{position:absolute}
+.me{bottom:0;left:50%;height:88%;transform:translateX(-50%);max-width:none}
+.pc{width:62%;right:-9%;top:9%;border-radius:8px;transform:rotate(4deg);box-shadow:0 18px 0 -6px var(--shade)}
+.hp{width:25%;left:0;top:13%;border-radius:16px;border:5px solid var(--navy);transform:rotate(-7deg);box-shadow:-10px 14px 0 -2px var(--shade)}
+.sv{width:25%;right:0;bottom:7%;border:7px solid #fff;transform:rotate(-5deg);box-shadow:8px 10px 0 -2px var(--shade)}
+
+.about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,90px)}
+.about .big{font-size:clamp(21px,2.2vw,28px);line-height:1.4;font-weight:550}
+.about p+p{margin-top:18px;color:var(--soft)}
+dl div{display:grid;grid-template-columns:116px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}dd{font-weight:650}
+
+
+.proj{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);padding:clamp(40px,5vw,68px) 0;border-top:1px solid var(--line);align-items:start}
+.proj:first-of-type{margin-top:44px}
+.proj h3{font-size:clamp(26px,2.6vw,34px);line-height:1.1;font-weight:800;font-stretch:110%}
+.proj .k{color:var(--accent);font-weight:650;margin:8px 0 14px}
+.proj li{padding:8px 0 8px 22px;position:relative;line-height:1.45}
+.proj li::before{content:"";position:absolute;left:0;top:17px;width:9px;height:9px;background:var(--accent)}
+.proj ul{margin-top:12px}
+.stack{margin-top:16px;font-weight:650}
+.stack span{color:var(--soft);font-weight:400}
+.z{all:unset;box-sizing:border-box;cursor:zoom-in;display:block;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.z:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.z img{width:100%;height:100%;object-fit:cover;object-position:top}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.gal .z{grid-column:span 2;aspect-ratio:16/10}
+.gal .z:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.gal.g3 .z{grid-column:span 3}.gal.g3 .z:first-child,.gal.g1 .z{grid-column:1/-1}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding-top:40px;border-top:1px solid var(--line)}
+.more p{color:var(--soft);margin-top:8px}
+
+.hw{background:var(--panel)}
+.lap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px}
+.lap svg{width:100%;height:auto;display:block}
+.lap [data-p]{cursor:pointer}
+.lap [data-p]:focus{outline:none}
+.lap [data-p] .hl{fill:none;stroke:transparent;stroke-width:5}
+.lap [data-p]:hover .hl,.lap [data-p]:focus-visible .hl{stroke:#a9bcec}
+.lap [data-p][aria-pressed=true] .hl{stroke:#fff}
+.lap text{font:700 17px Archivo,Arial,sans-serif;fill:#fff;pointer-events:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tabs button{min-height:44px;padding:6px 15px;border-radius:6px;border:2px solid var(--line);background:var(--bg);font-weight:650;font-size:16px}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+#pi{min-height:190px}#pi p{margin-top:10px;color:var(--soft)}
+.sub{margin-top:clamp(52px,6vw,84px);font-size:clamp(24px,2.4vw,30px);font-weight:800}
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,60px);margin-top:26px;align-items:start}
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:560px}
+.ph .z{aspect-ratio:3/4}
+.ph figcaption{grid-column:1/-1;font-size:15px;color:var(--soft)}
+.log li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.log h4{margin:0;font-size:17px;line-height:1.45;font-weight:700}.log p{color:var(--soft);font-size:16px;margin-top:3px}
+.log b{color:var(--accent)}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:26px;background:var(--navy);color:#fff;border-radius:10px;overflow:hidden}
+.flow li{padding:24px 22px 26px 34px;position:relative}
+.flow li:nth-child(even){background:#2a66dc}
+.flow li:not(:last-child)::after{content:"";position:absolute;z-index:1;right:-14px;top:50%;translate:0 -50%;border-left:14px solid var(--navy);border-block:18px solid transparent}
+.flow li:nth-child(even)::after{border-left-color:#2a66dc!important}
+.flow p{font-size:16px;line-height:1.45;color:#e6eeff;margin-top:6px}
+.scope{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:26px}
+.scope p{color:var(--soft);margin-top:6px}
+
+.job{display:grid;grid-template-columns:210px minmax(0,1fr) minmax(0,1.5fr);gap:12px 36px;padding:28px 0;border-top:1px solid var(--line)}
+.jobs{margin-top:40px;border-bottom:1px solid var(--line)}
+.job time{font-weight:650;color:var(--accent)}
+.job p,.edu p{color:var(--soft)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:24px}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}
+.certs .z{aspect-ratio:1.42;background:#fff}.certs .z img{object-fit:contain;object-position:center}
+.certs h3{margin-top:18px}.certs .k{color:var(--accent);font-weight:650;margin:4px 0 8px}.certs p{color:var(--soft)}
+
+.end{background:var(--navy);color:#fff}
+.end .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.end p{max-width:46ch;margin:16px 0 28px}
+.ct li{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:14px 0;border-top:1px solid #ffffff80}
+.ct a,.ct span{font-weight:700;font-size:18px;margin-right:auto;overflow-wrap:anywhere}
+.ct button{min-height:44px;padding:4px 16px;border:2px solid #fff;border-radius:6px;background:none;font-weight:650;font-size:16px}
+footer{background:var(--bg);color:var(--soft);padding:22px max(5vw,18px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+dialog{border:0;padding:0;margin:auto;background:#0b1430;color:#fff;border-radius:12px;max-width:min(1240px,94vw);max-height:94dvh;overflow:auto}
+dialog::backdrop{background:#060b1ccc}
+dialog img{max-height:calc(94dvh - 74px);width:auto;margin:auto}
+.bar{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:12px 14px 12px 20px}
+.bar button{flex:none;min-height:44px;padding:4px 18px;border-radius:6px;border:0;background:#fff;color:#14234f;font-weight:700}
+
+@media(max-width:1000px){
+ .proj,.lap,.doc,.about,.end .in{grid-template-columns:minmax(0,1fr)}
+ .flow{grid-template-columns:minmax(0,1fr)}
+ .flow li{padding:18px 22px}
+ .flow li:not(:last-child)::after{right:auto;left:22px;top:100%;translate:0 0;border:0;border-top:12px solid var(--navy);border-inline:14px solid transparent}
+ .flow li:nth-child(even)::after{border-left-color:transparent!important;border-top-color:#2a66dc!important}
+ .job{grid-template-columns:minmax(0,1fr)}
+ header .in{flex-wrap:wrap;gap:0}header b{padding-top:12px}
+ nav{width:calc(100% + 24px);margin:0 -12px}nav a{padding:10px 12px 14px}
+ html{scroll-padding-top:104px}
+}
+@media(max-width:760px){
+ .hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding:34px 0 10px}
+ .col{height:auto;aspect-ratio:1/1.02}
+ .more,.scope,.edu,.certs{grid-template-columns:minmax(0,1fr)}
+ .btn{flex:1 1 auto}
+ .log li{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Muhammad Firjatullah</b>
+<nav aria-label="Bagian halaman"><a href="#web">Web</a><a href="#hardware">Perangkat keras</a><a href="#pengalaman">Pengalaman</a><a href="#sertifikat">Sertifikat</a><a href="#kontak">Kontak</a></nav></div></header>
+
+<main>
+<section class="hero"><div class="in">
+ <div class="t"><h1>Muhammad Firjatullah</h1>
+ <p>Programmer web sekaligus teknisi komputer di Medan. Saya membuat aplikasi web dengan Laravel dan CodeIgniter, serta menangani laptop, printer, dan jaringan kantor.</p>
+ <div class="acts"><a class="btn b1" href="#web">Lihat karya</a><a class="btn b2" href="https://wa.me/6285180672897">Hubungi via WhatsApp</a></div></div>
+ <div class="col">
+  <img class="pc" src="assets/grosirku-home.webp" alt="Halaman depan web GrosirKu">
+  <img class="hp" src="assets/sewago-hp.webp" alt="Tampilan web SewaGo di HP">
+  <img class="me" src="assets/firja.webp" alt="Potret Muhammad Firjatullah mengenakan jas biru navy">
+  <img class="sv" src="assets/servis-1.webp" alt="Membuka laptop dengan obeng">
+ </div>
+</div></section>
+
+<section class="band"><div class="in about">
+ <div><p class="big">Saya lulusan Teknologi Rekayasa Perangkat Lunak yang membangun aplikasi web dan memperbaiki perangkat yang menjalankannya.</p>
+ <p>Di bidang web, saya mengerjakan frontend, backend, dan database dengan PHP, Laravel, CodeIgniter, dan MySQL. Sebagai fullstack programmer di PT Duta Maritim Jaya, saya mengembangkan dan memelihara aplikasi web perusahaan. Proyek lain yang saya kerjakan antara lain web rental kendaraan, toko grosir dengan kasir, dan pengelolaan laundry.</p>
+ <p>Di bidang perangkat keras, saya terbiasa mengganti SSD dan kartu Wi-Fi, menginstal ulang Windows, merawat printer, dan menangani gangguan LAN atau Wi-Fi. Pengalaman itu saya dapat saat magang di PT PLN Icon Plus dan berlanjut di tempat kerja berikutnya.</p>
+ <p>Dari magang itu pula skripsi saya berawal. Laporan kerusakan masih dicatat lewat WhatsApp dan spreadsheet, jadi saya membuat sistem yang mengelompokkan 1.692 laporan menurut tingkat keparahannya dengan algoritma K-Means.</p>
+ <p>Sebagai admin operasional di PT Cipta Karya Technology, saya juga mengelola data pelanggan dan tagihan, menjadwalkan teknisi, dan menindaklanjuti keluhan. Karena itu, saya terbiasa mencatat dengan rapi dan menjelaskan masalah teknis dengan bahasa yang mudah dipahami.</p></div>
+ <dl><div><dt>Domisili</dt><dd>Deli Serdang, Sumatera Utara</dd></div>
+ <div><dt>Pendidikan</dt><dd>D4 Politeknik Negeri Medan, 2021–2025</dd></div>
+ <div><dt>Web</dt><dd>HTML, CSS, JavaScript, PHP, CodeIgniter, Laravel, MySQL</dd></div>
+ <div><dt>Teknisi</dt><dd>Komputer, laptop, printer, LAN, Wi-Fi</dd></div>
+ <div><dt>Administrasi</dt><dd>Microsoft Word, Excel, laporan, arsip data</dd></div></dl>
+</div></section>
+
+<section class="band hw" id="web"><div class="in">
+ <h2>Karya web</h2>
+ <p class="lead">Aplikasi dan situs yang saya kerjakan untuk kebutuhan usaha, perusahaan, dan skripsi: penyewaan kendaraan, toko grosir, laundry, paket wisata, sampai laporan kerusakan perangkat. Tiap proyek memuat fitur utama dan teknologi yang dipakai. Nama dan angka pada aplikasi usaha adalah data contoh.</p>
+ <div id="projs"></div>
+ <div class="more">
+  <div><h3>Toko Roti</h3><p>Aplikasi desktop Windows dengan VB.NET dan MySQL. Masih tahap awal: kerangka menu untuk data roti, penjualan, dan laporan.</p></div>
+  <div><h3>Grosir Fajar</h3><p>Aplikasi toko grosir dengan PHP dan MySQL: stok, transaksi, catatan hutang, dan laporan.</p></div>
+  <div><h3>Palmacoco Sugar</h3><p>Halaman profil satu layar gulir untuk produsen gula kelapa, dengan Bootstrap dan Tailwind CSS.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="hardware"><div class="in">
+ <h2>Penanganan perangkat keras</h2>
+ <p class="lead">Pilih komponen pada laptop untuk melihat pekerjaan yang pernah saya lakukan.</p>
+ <div class="lap">
+ <svg viewBox="0 0 800 540" role="group" aria-label="Laptop dengan penutup bawah terbuka">
+  <defs><linearGradient id="g1" x2="0" y2="1"><stop stop-color="#3b4256"/><stop offset="1" stop-color="#232838"/></linearGradient><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#465a80"/><stop offset="1" stop-color="#33446a"/></linearGradient><linearGradient id="g3" x2="0" y2="1"><stop stop-color="#a7aebf"/><stop offset="1" stop-color="#7b8398"/></linearGradient></defs>
+  <rect x="14" y="22" width="780" height="512" rx="30" fill="#0003"/>
+  <rect x="6" y="8" width="780" height="512" rx="30" fill="#8d94a6"/><rect x="6" y="8" width="780" height="506" rx="30" fill="#b9bfcd"/>
+  <rect x="26" y="28" width="740" height="468" rx="18" fill="url(#g1)"/>
+  <g fill="#8d94a6" stroke="#5d6476" stroke-width="2"><circle cx="46" cy="48" r="8"/><circle cx="746" cy="48" r="8"/><circle cx="46" cy="476" r="8"/><circle cx="746" cy="476" r="8"/><circle cx="396" cy="46" r="7"/></g>
+  <g data-p="board"><path d="M70 66h652v212H520v24H262v-24H70z" fill="url(#g2)"/><path d="M430 90h70v40h40M430 110h50v50h60M250 250h110v30M300 90v40h50" fill="none" stroke="#8296bf" stroke-width="3"/><g fill="#1a2136"><rect x="312" y="228" width="46" height="34" rx="3"/><rect x="384" y="236" width="30" height="30" rx="3"/><rect x="440" y="226" width="56" height="42" rx="3"/></g><g fill="#c9ccd6"><rect x="280" y="272" width="16" height="9"/><rect x="304" y="272" width="16" height="9"/><rect x="510" y="250" width="9" height="16"/></g><path class="hl" d="M70 66h652v212H520v24H262v-24H70z"/><text x="306" y="216">Motherboard</text></g>
+  <g data-p="cool"><path d="M196 118C260 84 300 84 372 122" fill="none" stroke="#4d556b" stroke-width="22"/><path d="M196 114C260 80 300 80 372 118" fill="none" stroke="url(#g3)" stroke-width="18"/><rect x="344" y="96" width="92" height="84" rx="8" fill="url(#g3)"/><rect x="362" y="114" width="56" height="48" rx="4" fill="#c3c8d5"/><circle cx="150" cy="160" r="76" fill="#0b0e17"/><g id="fan" fill="#474f66"></g><circle cx="150" cy="160" r="21" fill="#8d94a6"/><circle cx="146" cy="156" r="13" fill="#b9bfcd"/><circle class="hl" cx="150" cy="160" r="78"/><text x="150" y="264" text-anchor="middle">Kipas</text></g>
+  <g data-p="ram"><rect x="548" y="86" width="150" height="58" rx="4" fill="#24304d"/><g fill="#111622"><rect x="558" y="94" width="28" height="34"/><rect x="592" y="94" width="28" height="34"/><rect x="626" y="94" width="28" height="34"/><rect x="660" y="94" width="28" height="34"/></g><path d="M554 139h138" stroke="#c3c8d5" stroke-width="7" stroke-dasharray="5 3"/><rect class="hl" x="544" y="82" width="158" height="66" rx="6"/><text x="623" y="172" text-anchor="middle">RAM</text></g>
+  <g data-p="wifi"><rect x="572" y="188" width="100" height="52" rx="4" fill="#d5d9e4"/><rect x="580" y="196" width="60" height="36" fill="#f5f6fa"/><path d="M596 214a20 20 0 0 1 28 0M602 220a11 11 0 0 1 16 0" fill="none" stroke="#14234f" stroke-width="3"/><circle cx="610" cy="226" r="2.5" fill="#14234f"/><path d="M664 200c40-10 60-30 76-120M664 226c50 0 70-30 84-120" fill="none" stroke="#0b0e17" stroke-width="4"/><rect class="hl" x="566" y="182" width="112" height="64" rx="6"/><text x="622" y="268" text-anchor="middle">Kartu Wi-Fi</text></g>
+  <g data-p="ssd"><rect x="560" y="306" width="172" height="164" rx="8" fill="#0b0e17"/><rect x="566" y="308" width="160" height="152" rx="6" fill="#4c566f"/><rect x="582" y="324" width="128" height="78" rx="3" fill="#e9ecf4"/><rect x="582" y="324" width="128" height="22" fill="#465a80"/><path d="M594 362h82M594 376h100M594 390h56" stroke="#8d94a6" stroke-width="4"/><rect class="hl" x="558" y="302" width="176" height="170" rx="10"/><text x="646" y="438" text-anchor="middle">SSD</text></g>
+  <g data-p="os"><rect x="62" y="318" width="470" height="152" rx="10" fill="#0b0e17"/><rect x="66" y="318" width="462" height="144" rx="8" fill="#2a3044"/><path d="M220 318v144M374 318v144" stroke="#151927" stroke-width="4"/><path d="M66 326a8 8 0 0 1 8-8h446a8 8 0 0 1 8 8" fill="none" stroke="#58617a" stroke-width="3"/><rect class="hl" x="60" y="314" width="474" height="158" rx="12"/><text x="297" y="398" text-anchor="middle">Baterai</text></g>
+ </svg>
+ <div><div class="tabs" id="tabs"></div><div id="pi" aria-live="polite"></div></div>
+ </div>
+
+ <h3 class="sub">Catatan lapangan di PT PLN Icon Plus, Januari–Maret 2025</h3>
+ <div class="doc">
+  <figure class="ph"><button class="z" data-img="assets/servis-1.webp" data-cap="Membuka rangka laptop"><img src="assets/servis-1.webp" alt="Membuka rangka laptop dengan obeng" loading="lazy"></button><button class="z" data-img="assets/servis-2.webp" data-cap="Melepas penutup bawah laptop"><img src="assets/servis-2.webp" alt="Melepas penutup bawah laptop" loading="lazy"></button><button class="z" data-img="assets/servis-3.webp" data-cap="Peralatan servis di meja kerja"><img src="assets/servis-3.webp" alt="Kotak peralatan servis oranye di samping beberapa laptop" loading="lazy"></button><figcaption>Dokumentasi magang di divisi Managed Service Personal Computer.</figcaption></figure>
+  <ul class="log" id="log"></ul>
+ </div>
+
+ <h3 class="sub">Alur kerja saat ada laporan kerusakan</h3>
+ <ul class="flow" id="flow"></ul>
+
+ <h3 class="sub">Perangkat yang saya tangani</h3>
+ <div class="scope" id="scope"></div>
+</div></section>
+
+<section class="band hw" id="pengalaman"><div class="in">
+ <h2>Pengalaman kerja</h2>
+ <div class="jobs" id="jobs"></div>
+ <h3 class="sub">Pendidikan</h3>
+ <div class="edu"><div><h3>Politeknik Negeri Medan</h3><p>D4 Teknik Komputer dan Informatika, 2021–2025. Mata kuliah relevan: logika algoritma, struktur data, data mining.</p></div><div><h3>SMA Negeri 1 Hamparan Perak</h3><p>Ilmu Pengetahuan Alam, 2018–2021. Mata pelajaran relevan: matematika, fisika, kimia, biologi.</p></div></div>
+</div></section>
+
+<section class="band" id="sertifikat"><div class="in">
+ <h2>Sertifikat</h2>
+ <p class="lead">Klik sertifikat untuk memperbesar.</p>
+ <div class="certs" id="certs"></div>
+</div></section>
+
+<section class="band end" id="kontak"><div class="in">
+ <div><h2>Butuh programmer atau teknisi?</h2><p>Ceritakan kebutuhan Anda lewat WhatsApp atau email.</p><a class="btn b1" href="https://wa.me/6285180672897">Chat di WhatsApp</a></div>
+ <ul class="ct"><li><a href="tel:+6285180672897">+62 851-8067-2897</a><button data-copy="+6285180672897">Salin</button></li><li><a href="mailto:muhammadfirja0978@gmail.com">muhammadfirja0978@gmail.com</a><button data-copy="muhammadfirja0978@gmail.com">Salin</button></li><li><span>Deli Serdang, Sumatera Utara</span></li></ul>
+</div></section>
+</main>
+<footer><div class="in"><span>Muhammad Firjatullah</span><span>Web dan perangkat keras</span></div></footer>
+
+<dialog id="dlg" aria-labelledby="cap"><div class="bar"><b id="cap"></b><button id="close">Tutup</button></div><div id="media"></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// Ubah isi halaman di daftar-daftar berikut.
+const projs=[
+ {t:'SewaGo',k:'Web rental mobil dan motor',d:'Dua aplikasi yang berbagi satu database: situs untuk pelanggan dan panel untuk admin. Pesanan pelanggan langsung muncul di panel.',
+  l:['Cek ketersediaan kendaraan per tanggal, dengan pencegah jadwal bentrok','Daftar akun dengan verifikasi OTP dan foto KTP','Pembayaran transfer, e-wallet, QRIS, atau tunai','Denda keterlambatan dihitung otomatis, laporan bisa diekspor ke Excel'],
+  s:'Laravel 10, PHP, MySQL',g:[['sewago-home','Beranda SewaGo'],['sewago-kendaraan','Daftar kendaraan SewaGo'],['sewago-admin','Dashboard admin SewaGo'],['sewago-hp','SewaGo di layar HP']]},
+ {t:'GrosirKu',k:'Toko grosir daring dan kasir toko',d:'Toko web untuk pelanggan grosir, digabung dengan kasir dan pengelolaan stok untuk pemiliknya.',
+  l:['Harga turun otomatis sesuai jumlah pembelian','Kasir membaca barcode dari alat scanner atau kamera','Aturan DP, jatuh tempo, dan pengingat pembayaran','Cetak label QR barang dan pantau pengantaran'],
+  s:'Laravel 10, PHP, MySQL',g:[['grosirku-home','Beranda GrosirKu'],['grosirku-kasir','Kasir toko GrosirKu'],['grosirku-admin','Dashboard admin GrosirKu'],['grosirku-belanja','Katalog barang GrosirKu']]},
+ {t:'Lapor Kerusakan',k:'Skripsi, PT PLN Icon Plus SBU Medan, 2025',d:'Sistem yang mengelompokkan laporan kerusakan perangkat menjadi ringan, sedang, dan berat, supaya teknisi tahu mana yang didahulukan.',
+  l:['Algoritma K-Means dijalankan pada 1.692 laporan kerusakan','Jumlah klaster diuji dengan Elbow, Silhouette, dan Davies-Bouldin','Formulir laporan untuk pengguna, dashboard analisis untuk admin'],
+  s:'Python, Flask, MySQL',c:'g3',g:[['kmeans-dashboard','Dashboard analisis klaster'],['kmeans-form','Formulir laporan kerusakan'],['pln-form','Versi awal saat magang: formulir perbaikan perangkat']]},
+ {t:'Tour Travel Bali',k:'Web pemesanan paket wisata, proyek tim',d:'Pelanggan memilih paket, menentukan tanggal dan jumlah orang, lalu membayar dan memberi ulasan. Bagian saya antarmuka pelanggan dan halaman ulasan.',
+  l:['Paket wisata dengan rincian destinasi dan harga per orang','Pemesanan, riwayat pembayaran, dan invoice','Panel admin untuk paket, kendaraan, pembayaran, refund, dan laporan'],
+  s:'CodeIgniter 4, PHP, MySQL',g:[['bali-paket','Paket perjalanan Tour Travel Bali'],['bali-detail','Detail paket wisata Ubud'],['bali-admin','Dashboard admin Tour Travel Bali'],['bali-hp','Tour Travel Bali di layar HP']]},
+ {t:'Laundry 1Nic',k:'Aplikasi pengelolaan laundry',d:'Pelanggan mendaftar dan memesan sendiri, sedangkan admin mencatat transaksi sampai cucian selesai.',
+  l:['Harga per kilo atau per potong untuk tiap jenis cucian','Status pesanan: proses, selesai, atau batal','Data pegawai dan pelanggan, serta cetak laporan per tanggal'],
+  s:'CodeIgniter 3, PHP, MySQL',c:'g3',g:[['laundry-jenis','Data jenis dan harga laundry'],['laundry-transaksi','Halaman transaksi laundry'],['laundry-pemesanan','Daftar pemesanan laundry']]},
+ {t:'Niraco Renga Indonesia',k:'Situs profil eksportir gula kelapa dan aren',d:'Situs berbahasa Inggris untuk calon pembeli luar negeri, berisi produk, kemitraan, dan kontak.',
+  l:['Halaman produk dengan detail gula aren dan gula kelapa','Pilihan bahasa di menu','Tampilan menyesuaikan layar HP'],
+  s:'HTML, Tailwind CSS, JavaScript',c:'g3',g:[['niraco-home','Beranda Niraco'],['niraco-produk','Halaman produk Niraco'],['niraco-hp','Niraco di layar HP']]},
+ {t:'PT Duta Maritim Jaya',k:'Situs profil perusahaan distribusi',d:'Situs perusahaan tempat saya bekerja sebagai fullstack programmer, lengkap dengan panel untuk mengisi konten.',
+  l:['Halaman distribusi, berita, dan kontak','Lowongan kerja dan data pelamar','Panel admin untuk konten dan lowongan'],
+  s:'CodeIgniter 4, PHP, MySQL',c:'g1',g:[['dmj','Halaman distribusi PT Duta Maritim Jaya']]}];
+$('projs').innerHTML=projs.map(p=>`<article class="proj"><div class="gal ${p.c||''}">${p.g.map(([f,a])=>`<button class="z" data-img="assets/${f}.webp" data-cap="${a}"><img src="assets/${f}.webp" alt="${a}" loading="lazy"></button>`).join('')}</div><div><h3>${p.t}</h3><p class="k">${p.k}</p><p>${p.d}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul><p class="stack"><span>Dibuat dengan</span> ${p.s}</p></div></article>`).join('');
+
+const parts={
+ ssd:['SSD','Mengganti SSD laptop','Mengganti SSD laptop kerja, lalu menginstal ulang dan memperbarui Windows supaya laptop siap dipakai kembali.'],
+ ram:['RAM','Mengganti RAM','Penggantian RAM termasuk pekerjaan perangkat keras yang saya pelajari dan kerjakan selama magang.'],
+ wifi:['Kartu Wi-Fi','Mengganti kartu Wi-Fi','Memeriksa laptop di Pusmanpro, lalu mengganti kartu Wi-Fi di dalamnya.'],
+ board:['Motherboard','Merujuk kerusakan motherboard','PC dengan motherboard rusak saya antar ke service center HP, karena kerusakannya perlu ditangani pihak resmi.'],
+ cool:['Kipas','Perawatan berkala','Pemeriksaan dan perawatan rutin komputer serta laptop, supaya masalah diketahui sebelum perangkat berhenti bekerja.'],
+ os:['Baterai','Pemeriksaan dan pendataan','Memeriksa kondisi perangkat dan mencatat kebutuhan perbaikan atau penggantiannya dalam inventaris aset IT.']};
+const gs=[...document.querySelectorAll('[data-p]')];
+$('tabs').innerHTML=Object.entries(parts).map(([k,v])=>`<button data-t="${k}">${v[0]}</button>`).join('');
+const pick=k=>{for(const e of document.querySelectorAll('[data-p],[data-t]'))e.setAttribute('aria-pressed',(e.dataset.p||e.dataset.t)===k);$('pi').innerHTML=`<h3>${parts[k][1]}</h3><p>${parts[k][2]}</p>`};
+for(const g of gs){g.setAttribute('role','button');g.setAttribute('tabindex','0');g.setAttribute('aria-label',parts[g.dataset.p][0]);g.onclick=()=>pick(g.dataset.p);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g.dataset.p)}}}
+$('tabs').onclick=e=>{const k=e.target.dataset.t;if(k)pick(k)};
+$('fan').innerHTML=Array.from({length:11},(_,i)=>`<path d="M150 142C160 124 178 108 190 104C194 122 180 140 162 150Z" transform="rotate(${i*360/11} 150 160)"/>`).join('');
+pick('ssd');
+
+$('log').innerHTML=[
+ ['6–10 Jan','Pendataan dan perbaikan di Binjai','Mendata laptop divisi, memperbaiki perangkat di PLN Binjai, menginstal laptop, dan menangani HDD bermasalah.'],
+ ['13–17 Jan','Ganti SSD, HDD, dan kartu Wi-Fi','Mengganti SSD dan HDD laptop, mengganti kartu Wi-Fi laptop di Pusmanpro, memperbaiki perangkat di Lubuk Pakam, lalu mengantar kembali laptop yang selesai.'],
+ ['20–24 Jan','Instal ulang dan servis ke HP','Menginstal ulang laptop karyawan, mengantar laptop rusak ke service center HP, membeli suku cadang, dan mencatat serah terima perangkat.'],
+ ['30–31 Jan','Merancang web laporan kerusakan','Menganalisis masalah pencatatan yang masih lewat WhatsApp dan spreadsheet, lalu membuat use case, flowchart, dan rancangan database.'],
+ ['3–7 Feb','Membangun dan menguji web','Membuat halaman login, data perangkat, dan dashboard, lalu mengujinya dari sisi admin dan pengguna. Perbaikan laptop tetap berjalan.'],
+ ['Feb–Mar','Dukungan IT dan data untuk skripsi','Membantu kendala perangkat dan jaringan karyawan, mendata aset, mewawancarai teknisi, serta mengolah 1.692 laporan kerusakan.']
+].map(([a,b,c])=>`<li><b>${a}</b><div><h4>${b}</h4><p>${c}</p></div></li>`).join('');
+$('flow').innerHTML=[['Terima laporan','Catat jenis perangkat, gejala, dan lokasinya.'],['Identifikasi','Bedakan masalah hardware, software, atau jaringan.'],['Jadwalkan','Dahulukan sesuai tingkat keparahan.'],['Perbaiki','Ganti komponen, instal ulang, atau rujuk ke service center.'],['Dokumentasikan','Catat hasil dan riwayat perangkat.']].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+$('scope').innerHTML=[['Komputer dan laptop','Perakitan, penggantian komponen, dan perawatan berkala.'],['Printer','Instalasi, konfigurasi, pemeliharaan, dan perbaikan.'],['Sistem dan aplikasi','Instalasi Windows, pembaruan, dan software kerja.'],['Jaringan','Gangguan LAN, Wi-Fi, dan koneksi internet kantor.'],['Smartphone','Konfigurasi dan perbaikan perangkat kerja.'],['Aset IT','Inventarisasi, cek kondisi, dan laporan kendala.']].map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');
+
+$('jobs').innerHTML=[
+ ['Des 2025 – Agu 2026','Admin Operasional','PT Cipta Karya Technology, Medan','Mengelola data pelanggan internet, tagihan, dan pembayaran. Menjadwalkan teknisi, menindaklanjuti keluhan dan gangguan, serta menyusun laporan harian dan bulanan.'],
+ ['Apr 2025 – Des 2025','Fullstack Programmer','PT Duta Maritim Jaya, Medan','Mengembangkan dan memelihara aplikasi web, dari frontend, backend, sampai database. Memperbaiki komputer, laptop, printer, dan smartphone, serta menangani jaringan kantor dan inventaris aset IT.'],
+ ['Jan 2025 – Mar 2025','IT Support (magang)','PT PLN Icon Plus, Medan','Memelihara dan memperbaiki perangkat karyawan, menginstal sistem operasi dan aplikasi, menangani gangguan LAN dan Wi-Fi, serta mencatat aset dan kendala IT.'],
+ ['Jun 2022 – Feb 2023','Driver Ekspedisi','PT Nusantara Ekspres Kilat, Medan','Menyortir dan mengantar paket sesuai rute, memperbarui status lewat aplikasi pemindaian, melayani penerima, dan membuat laporan pengiriman.']
+].map(([a,b,c,d])=>`<article class="job"><time>${a}</time><div><h3>${b}</h3><p>${c}</p></div><p>${d}</p></article>`).join('');
+
+$('certs').innerHTML=[
+ ['vsga','Junior Graphic Designer','VSGA Digital Talent Scholarship, 2024','Pelatihan 90 jam oleh BBPSDMP Kominfo Medan: prinsip dasar desain, komunikasi, design brief, perangkat lunak desain, dan penciptaan karya.'],
+ ['frontend','Dasar Front End Web Developer','Politeknik Negeri Medan, 2024','Sertifikat kompetensi dari Himpunan Mahasiswa Program Studi Teknologi Rekayasa Perangkat Lunak.'],
+ ['adse','SAP Analytics Cloud dan SAP Build Apps','ASEAN Data Science Explorers, 2024','Menyelesaikan sesi pelatihan dari SAP dan ASEAN Foundation dengan nilai 100.']
+].map(([f,t,k,d])=>`<div><button class="z" data-img="assets/sert-${f}.webp" data-cap="${t}, ${k}"><img src="assets/sert-${f}.webp" alt="Sertifikat ${t}" loading="lazy"></button><h3>${t}</h3><p class="k">${k}</p><p>${d}</p></div>`).join('');
+
+const dlg=$('dlg');
+document.addEventListener('click',async e=>{
+ const m=e.target.closest('[data-img]'),c=e.target.closest('[data-copy]');
+ if(m){$('cap').textContent=m.dataset.cap;
+  const el=new Image();el.src=m.dataset.img;el.alt=m.dataset.cap;
+  $('media').replaceChildren(el);dlg.showModal()}
+ if(c){let ok=true;try{await navigator.clipboard.writeText(c.dataset.copy)}catch{ok=false}
+  c.textContent=ok?'Tersalin':'Gagal, salin manual';setTimeout(()=>c.textContent='Salin',1800)}
+ if(e.target===dlg)dlg.close();
+});
+$('close').onclick=()=>dlg.close();
+dlg.onclose=()=>$('media').replaceChildren();
+}
+</script>
+</body>
+</html>
